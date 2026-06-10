@@ -1,0 +1,1 @@
+import{r as e,j as s,N as a}from"./index-DO2lZfkK.js";import{g as o}from"./auth-MtCOrLRX.js";function c(){const[t,r]=e.useState(null);return e.useEffect(()=>{r(o()?"/dashboard":"/login")},[]),t?s.jsx(a,{to:t}):s.jsx("div",{className:"min-h-screen bg-background"})}export{c as component};
